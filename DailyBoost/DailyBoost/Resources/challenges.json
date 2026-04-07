@@ -1,0 +1,366 @@
+[
+  {
+    "id": 1,
+    "title": "5-Minute Meditation",
+    "description": "Find a quiet spot, close your eyes, and focus on your breathing for 5 minutes. Let thoughts pass without judgment.",
+    "category": "mindfulness",
+    "durationMinutes": 5
+  },
+  {
+    "id": 2,
+    "title": "Box Breathing",
+    "description": "Practice box breathing: inhale for 4 seconds, hold for 4, exhale for 4, hold for 4. Repeat for 3 minutes.",
+    "category": "mindfulness",
+    "durationMinutes": 3
+  },
+  {
+    "id": 3,
+    "title": "Gratitude Journal",
+    "description": "Write down three things you are grateful for today. Be specific about why each one matters to you.",
+    "category": "mindfulness",
+    "durationMinutes": null
+  },
+  {
+    "id": 4,
+    "title": "Mindful Eating",
+    "description": "Eat one meal or snack with zero distractions. Focus on the taste, texture, and aroma of every bite.",
+    "category": "mindfulness",
+    "durationMinutes": null
+  },
+  {
+    "id": 5,
+    "title": "Body Scan",
+    "description": "Lie down and slowly scan your attention from your toes to the top of your head, noticing any tension or sensation.",
+    "category": "mindfulness",
+    "durationMinutes": 10
+  },
+  {
+    "id": 6,
+    "title": "Mindful Walking",
+    "description": "Take a 10-minute walk and pay close attention to each step, the sounds around you, and the feeling of air on your skin.",
+    "category": "mindfulness",
+    "durationMinutes": 10
+  },
+  {
+    "id": 7,
+    "title": "Digital Silence",
+    "description": "Put your phone on silent for one hour and be fully present in whatever you are doing.",
+    "category": "mindfulness",
+    "durationMinutes": 60
+  },
+  {
+    "id": 8,
+    "title": "Positive Affirmations",
+    "description": "Stand in front of a mirror and say three positive affirmations about yourself out loud. Mean every word.",
+    "category": "mindfulness",
+    "durationMinutes": null
+  },
+  {
+    "id": 9,
+    "title": "Cloud Watching",
+    "description": "Spend 5 minutes outside looking at the sky. Notice shapes, colors, and the movement of clouds without checking your phone.",
+    "category": "mindfulness",
+    "durationMinutes": 5
+  },
+  {
+    "id": 10,
+    "title": "Single-Tasking Hour",
+    "description": "Pick one task and work on it for 25 minutes without switching to anything else. Give it your full attention.",
+    "category": "mindfulness",
+    "durationMinutes": 25
+  },
+  {
+    "id": 11,
+    "title": "20 Push-Ups",
+    "description": "Drop and do 20 push-ups. Modify on your knees if needed. Focus on good form over speed.",
+    "category": "fitness",
+    "durationMinutes": null
+  },
+  {
+    "id": 12,
+    "title": "Full-Body Stretch",
+    "description": "Stretch every major muscle group: neck, shoulders, back, hips, hamstrings, and calves. Hold each stretch for 20 seconds.",
+    "category": "fitness",
+    "durationMinutes": 10
+  },
+  {
+    "id": 13,
+    "title": "30-Minute Walk",
+    "description": "Get outside and walk briskly for 30 minutes. Pick a route you enjoy and let your mind wander.",
+    "category": "fitness",
+    "durationMinutes": 30
+  },
+  {
+    "id": 14,
+    "title": "Plank Challenge",
+    "description": "Hold a plank for as long as you can, rest for 30 seconds, then do it once more. Track your time and try to beat it next week.",
+    "category": "fitness",
+    "durationMinutes": null
+  },
+  {
+    "id": 15,
+    "title": "Yoga Sun Salutation",
+    "description": "Perform 5 rounds of Sun Salutation A. Move slowly and sync each movement with your breath.",
+    "category": "fitness",
+    "durationMinutes": 10
+  },
+  {
+    "id": 16,
+    "title": "Dance Break",
+    "description": "Put on your favorite upbeat song and dance like nobody is watching. Let loose and have fun with it.",
+    "category": "fitness",
+    "durationMinutes": 5
+  },
+  {
+    "id": 17,
+    "title": "Wall Sit",
+    "description": "Find a wall, slide down into a seated position, and hold for 60 seconds. Rest and repeat two more times.",
+    "category": "fitness",
+    "durationMinutes": 5
+  },
+  {
+    "id": 18,
+    "title": "Stair Climber",
+    "description": "Find a staircase and go up and down 10 times. If no stairs are available, do 50 high knees instead.",
+    "category": "fitness",
+    "durationMinutes": 10
+  },
+  {
+    "id": 19,
+    "title": "Morning Jumping Jacks",
+    "description": "Start your day with 3 sets of 25 jumping jacks. Get your heart rate up and your blood flowing.",
+    "category": "fitness",
+    "durationMinutes": 5
+  },
+  {
+    "id": 20,
+    "title": "Balance Practice",
+    "description": "Stand on one foot for 30 seconds, then switch. Try closing your eyes for an extra challenge. Do 3 rounds per side.",
+    "category": "fitness",
+    "durationMinutes": 5
+  },
+  {
+    "id": 21,
+    "title": "Compliment a Stranger",
+    "description": "Give a genuine, specific compliment to someone you interact with today. Notice how it makes both of you feel.",
+    "category": "social",
+    "durationMinutes": null
+  },
+  {
+    "id": 22,
+    "title": "Call a Friend",
+    "description": "Call someone you have not spoken to in a while. Skip the text and have a real voice conversation for at least 10 minutes.",
+    "category": "social",
+    "durationMinutes": 10
+  },
+  {
+    "id": 23,
+    "title": "Write a Thank-You Note",
+    "description": "Write a handwritten or heartfelt digital thank-you note to someone who has made a difference in your life.",
+    "category": "social",
+    "durationMinutes": null
+  },
+  {
+    "id": 24,
+    "title": "Random Act of Kindness",
+    "description": "Do something unexpectedly kind for someone today: hold a door, pay for a coffee, leave an encouraging note, or help carry groceries.",
+    "category": "social",
+    "durationMinutes": null
+  },
+  {
+    "id": 25,
+    "title": "Active Listening",
+    "description": "In your next conversation, focus entirely on listening. Ask follow-up questions and resist the urge to talk about yourself.",
+    "category": "social",
+    "durationMinutes": null
+  },
+  {
+    "id": 26,
+    "title": "Family Check-In",
+    "description": "Reach out to a family member you have not connected with recently. Ask how they are really doing and listen with care.",
+    "category": "social",
+    "durationMinutes": null
+  },
+  {
+    "id": 27,
+    "title": "Share a Meal",
+    "description": "Invite someone to eat with you today, whether it is a coworker, friend, or neighbor. Enjoy the company.",
+    "category": "social",
+    "durationMinutes": null
+  },
+  {
+    "id": 28,
+    "title": "Introduce Yourself",
+    "description": "Strike up a brief, friendly conversation with someone new today. It could be a neighbor, a barista, or a colleague you have not met.",
+    "category": "social",
+    "durationMinutes": null
+  },
+  {
+    "id": 29,
+    "title": "Sketch Something",
+    "description": "Grab a pencil and paper and sketch something you see around you. Skill level does not matter; just observe and draw.",
+    "category": "creativity",
+    "durationMinutes": 15
+  },
+  {
+    "id": 30,
+    "title": "Write a Short Poem",
+    "description": "Write a poem of at least four lines about anything that inspires you today. Do not overthink it; let the words flow.",
+    "category": "creativity",
+    "durationMinutes": null
+  },
+  {
+    "id": 31,
+    "title": "Photo Walk",
+    "description": "Take 10 intentional photos during your day. Look for interesting light, patterns, textures, or moments.",
+    "category": "creativity",
+    "durationMinutes": 15
+  },
+  {
+    "id": 32,
+    "title": "Hum a New Melody",
+    "description": "Create a short original melody by humming or whistling. Record it on your phone so you do not forget it.",
+    "category": "creativity",
+    "durationMinutes": null
+  },
+  {
+    "id": 33,
+    "title": "Build Something with Your Hands",
+    "description": "Use household items to build or craft something: origami, a card, a small sculpture, or a paper airplane. Get tactile.",
+    "category": "creativity",
+    "durationMinutes": 20
+  },
+  {
+    "id": 34,
+    "title": "Write a Micro Story",
+    "description": "Write a complete story in exactly 50 words. Give it a beginning, middle, and end.",
+    "category": "creativity",
+    "durationMinutes": null
+  },
+  {
+    "id": 35,
+    "title": "Color or Doodle",
+    "description": "Spend 10 minutes coloring in a coloring book or filling a blank page with doodles. Let your hand move freely.",
+    "category": "creativity",
+    "durationMinutes": 10
+  },
+  {
+    "id": 36,
+    "title": "Reimagine a Recipe",
+    "description": "Take a recipe you know well and change one ingredient or technique. Cook it and taste the difference.",
+    "category": "creativity",
+    "durationMinutes": null
+  },
+  {
+    "id": 37,
+    "title": "Skincare Routine",
+    "description": "Give your face some love: cleanse, moisturize, and apply sunscreen. Take your time and enjoy the ritual.",
+    "category": "selfCare",
+    "durationMinutes": null
+  },
+  {
+    "id": 38,
+    "title": "1-Hour Digital Detox",
+    "description": "Put all screens away for a full hour. Read, go outside, cook, or just sit with your thoughts.",
+    "category": "selfCare",
+    "durationMinutes": 60
+  },
+  {
+    "id": 39,
+    "title": "Hydration Challenge",
+    "description": "Drink at least 8 glasses of water today. Set reminders if you need to and track each glass.",
+    "category": "selfCare",
+    "durationMinutes": null
+  },
+  {
+    "id": 40,
+    "title": "Declutter One Space",
+    "description": "Pick one small area, a drawer, shelf, or corner, and declutter it. Toss, donate, or organize what is there.",
+    "category": "selfCare",
+    "durationMinutes": 15
+  },
+  {
+    "id": 41,
+    "title": "Take a Power Nap",
+    "description": "Set an alarm for 20 minutes, lie down, and let yourself rest. Even if you do not sleep, the quiet time helps.",
+    "category": "selfCare",
+    "durationMinutes": 20
+  },
+  {
+    "id": 42,
+    "title": "Warm Bath or Shower",
+    "description": "Take a long, warm shower or bath. Use it as a chance to unwind. Add some music or a scented candle if you like.",
+    "category": "selfCare",
+    "durationMinutes": null
+  },
+  {
+    "id": 43,
+    "title": "Prepare a Healthy Snack",
+    "description": "Make yourself a nutritious snack: fruit with nut butter, veggies with hummus, or a smoothie. Fuel your body well.",
+    "category": "selfCare",
+    "durationMinutes": null
+  },
+  {
+    "id": 44,
+    "title": "Early Bedtime",
+    "description": "Go to bed 30 minutes earlier than usual tonight. Put screens away, dim the lights, and let yourself wind down.",
+    "category": "selfCare",
+    "durationMinutes": null
+  },
+  {
+    "id": 45,
+    "title": "Read 10 Pages",
+    "description": "Pick up a book, any book, and read at least 10 pages. Physical pages are best, but an e-reader works too.",
+    "category": "learning",
+    "durationMinutes": null
+  },
+  {
+    "id": 46,
+    "title": "Learn a New Word",
+    "description": "Look up a word you do not know in a dictionary. Learn its meaning, origin, and use it in a sentence today.",
+    "category": "learning",
+    "durationMinutes": null
+  },
+  {
+    "id": 47,
+    "title": "Watch a TED Talk",
+    "description": "Find and watch one TED Talk on a topic that interests you. Take a moment afterward to reflect on the key idea.",
+    "category": "learning",
+    "durationMinutes": 18
+  },
+  {
+    "id": 48,
+    "title": "Practice a New Skill",
+    "description": "Spend 15 minutes practicing something you want to improve: a language, an instrument, coding, cooking, or anything else.",
+    "category": "learning",
+    "durationMinutes": 15
+  },
+  {
+    "id": 49,
+    "title": "Listen to a Podcast Episode",
+    "description": "Pick a podcast on a subject you know nothing about. Listen to one full episode and see what you learn.",
+    "category": "learning",
+    "durationMinutes": null
+  },
+  {
+    "id": 50,
+    "title": "Teach Someone Something",
+    "description": "Explain a concept you understand well to someone else. Teaching is one of the best ways to deepen your own knowledge.",
+    "category": "learning",
+    "durationMinutes": null
+  },
+  {
+    "id": 51,
+    "title": "Explore a Wikipedia Rabbit Hole",
+    "description": "Open Wikipedia, pick a random article, and follow at least three links to related topics. See where curiosity takes you.",
+    "category": "learning",
+    "durationMinutes": 15
+  },
+  {
+    "id": 52,
+    "title": "Daily Brain Teaser",
+    "description": "Solve a riddle, logic puzzle, or crossword clue. Challenge your brain with something that makes you think differently.",
+    "category": "learning",
+    "durationMinutes": 10
+  }
+]
