@@ -1,0 +1,42 @@
+export const helplines = [
+  {
+    id: 'bzga',
+    nameKey: 'helplines.bzga',
+    descKey: 'helplines.bzgaDesc',
+    hoursKey: 'helplines.bzgaHours',
+    phone: '0800 1 37 27 00',
+    website: null,
+  },
+  {
+    id: 'caritas',
+    nameKey: 'helplines.caritas',
+    descKey: 'helplines.caritasDesc',
+    hoursKey: null,
+    phone: null,
+    website: 'https://www.caritas.de/hilfeundberatung/onlineberatung/suchtberatung',
+  },
+  {
+    id: 'diakonie',
+    nameKey: 'helplines.diakonie',
+    descKey: 'helplines.diakonieDesc',
+    hoursKey: null,
+    phone: null,
+    website: 'https://www.diakonie.de/hilfe-vor-ort',
+  },
+  {
+    id: 'gambanon',
+    nameKey: 'helplines.gambAnon',
+    descKey: 'helplines.gambAnonDesc',
+    hoursKey: null,
+    phone: null,
+    website: 'https://www.anonyme-spieler.org',
+  },
+  {
+    id: 'online',
+    nameKey: 'helplines.online',
+    descKey: 'helplines.onlineDesc',
+    hoursKey: null,
+    phone: null,
+    website: 'https://www.check-dein-spiel.de',
+  },
+];
